@@ -1,0 +1,10 @@
+:root{--ink:#f4ead5;--muted:#a9b6c1;--deep:#0a2038;--deep2:#102d4c;--line:rgba(244,234,213,.18);--lime:#00f0b5;--coral:#c87d55;--sea:#19b5b0}
+body{background:var(--deep);color:var(--ink)}
+.topbar{background:rgba(10,32,56,.9)}
+.hero-art{background:linear-gradient(150deg,#1a7774,#0d3c56 45%,#071d36)}
+.hero-art:after{background:linear-gradient(180deg,transparent,#071d36)}
+.island{background:#17534a}.island-b{background:#24695a}
+.sun{background:#ead6a4}.wave{border-top-color:rgba(0,240,181,.65)}
+.art-label{color:var(--lime)}
+.production{background:linear-gradient(90deg,rgba(0,240,181,.12),transparent)}
+.card-marimba{--card-color:rgba(0,240,181,.2)}.card-bombo{--card-color:rgba(200,125,85,.2)}.card-cununo{--card-color:rgba(25,181,176,.2)}.card-guasa{--card-color:rgba(234,214,164,.2)}
