@@ -1,0 +1,11 @@
+Copiar y renombrar los GIF de FASE 5 con estos nombres para que aparezcan en la galería:
+
+Carrera del Sombrero de Paja.gif                  -> gif-correr.gif
+Salto de yubarta sobre la lancha.gif             -> gif-salto-ballena.gif
+Viaje en bote al paraíso tropical.gif            -> gif-bote-paraiso.gif
+Animación del tambor del Pacífico Colombiano.gif -> gif-tambor-pacifico.gif
+
+Los otros GIF quedan disponibles para futuras secciones:
+Viaje en brujita por el río Sanquianga.gif
+Viaje lluvioso en mototaxi.gif
+Viaje musical por el Pacífico Colombiano.gif

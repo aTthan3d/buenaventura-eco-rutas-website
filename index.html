@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#07151a">
+  <meta name="theme-color" content="#1E4D2B">
   <meta name="description" content="Buenaventura: Palafitos de la Vida 3D, experiencia WebGL educativa sobre el Pacífico colombiano.">
   <title>Buenaventura · Palafitos de la Vida 3D</title>
   <link rel="stylesheet" href="styles.css">
@@ -13,8 +13,8 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#inicio"><span class="brand-mark">CAN</span><span>Buenaventura<br><small>Palafitos de la Vida 3D</small></span></a>
-    <nav aria-label="Navegación principal"><a href="#proyecto">Proyecto</a><a href="#experiencia">Experiencia</a><a href="#produccion">Producción</a><a href="#entregables">Entregables</a></nav>
-    <a class="nav-cta" href="juego/index.html">Jugar WebGL</a>
+    <nav aria-label="Navegación principal"><a href="#proyecto">Proyecto</a><a href="#rutas">Rutas</a><a href="#movimiento">Fotogramas</a><a href="#produccion">Producción</a><a href="#entregables">Entregables</a></nav>
+    <a class="nav-cta" href="https://atthan3d.github.io/buenaventura-eco-rutas-webgl/" target="_blank" rel="noreferrer">Jugar WebGL</a>
   </header>
 
   <main id="inicio">
@@ -23,7 +23,7 @@
         <p class="eyebrow">Proyecto multimedia interactivo · Fase 5</p>
         <h1>El Pacífico se aprende<br><em>jugando.</em></h1>
         <p class="lede">Una experiencia 3D ambientada en Buenaventura para explorar sus paisajes, reconocer sus instrumentos autóctonos y descubrir la memoria viva de sus comunidades.</p>
-        <div class="hero-actions"><a class="button primary" href="juego/index.html">Abrir prototipo WebGL</a><a class="button ghost" href="#proyecto">Conocer el proyecto</a></div>
+        <div class="hero-actions"><a class="button primary" href="https://atthan3d.github.io/buenaventura-eco-rutas-webgl/" target="_blank" rel="noreferrer">Abrir prototipo WebGL</a><a class="button ghost" href="#proyecto">Conocer el proyecto</a></div>
         <div class="facts"><span><strong>WebGL</strong> Unity</span><span><strong>4</strong> instrumentos</span><span><strong>1</strong> ruta cultural</span></div>
       </div>
       <div class="hero-art" aria-label="Ilustración abstracta de mar, manglar y marimba"><div class="sun"></div><div class="island island-a"></div><div class="island island-b"></div><div class="wave wave-a"></div><div class="wave wave-b"></div><div class="canoe"></div><div class="art-label">Rutas del Pacífico</div></div>
@@ -44,6 +44,30 @@
       </div>
     </section>
 
+    <section class="section routes" id="rutas">
+      <div class="section-heading"><p class="eyebrow">Mapa de Buenaventura</p><h2>Una ruta, cinco paisajes.</h2><p>Las sesiones se organizan como paradas cortas para que el visitante entienda el territorio antes de entrar al juego.</p></div>
+      <div class="route-rail">
+        <article class="route-card route-pinal"><img class="route-image" src="assets/Puente%20del%20Pi%C3%B1al_%20Muelle%20Pesquero.png" alt="Puente del Piñal"><span>01 · Inicio</span><h3>Puente del Piñal</h3><p>Punto de encuentro, tutorial y ensamble final de los cuatro instrumentos.</p></article>
+        <article class="route-card route-bocana"><img class="route-image" src="assets/La%20Bocana_%20Eco-Rutas%20del%20Pac%C3%ADfico.png" alt="La Bocana"><span>02 · Manglar</span><h3>La Bocana</h3><p>Agua, palafitos y marimba: una sesión para escuchar el pulso del litoral.</p></article>
+        <article class="route-card route-juanchaco"><img class="route-image" src="assets/Eco-Rutas%20del%20Pac%C3%ADfico_%20Juanchaco%20y%20Ladrilleros.png" alt="Juanchaco y Ladrilleros"><span>03 · Playa</span><h3>Juanchaco–Ladrilleros</h3><p>Senderos costeros, casas pequeñas y una escala amable para el personaje.</p></article>
+        <article class="route-card route-malaga"><img class="route-image" src="assets/Bah%C3%ADa%20M%C3%A1laga_%20Aventura%20Eco-Rutera.png" alt="Bahía Málaga"><span>04 · Océano</span><h3>Bahía Málaga</h3><p>La ballena yubarta, navegación y fauna marina en una escena abierta.</p></article>
+        <article class="route-card route-san-cipriano"><img class="route-image" src="assets/Aventura%20eco-tur%C3%ADstica%20en%20San%20Cipriano.png" alt="San Cipriano"><span>05 · Selva</span><h3>San Cipriano</h3><p>Cununo y guasá entre vegetación, relatos y sonidos de la selva pluvial.</p></article>
+      </div>
+    </section>
+
+    <section class="section motion" id="movimiento">
+      <div class="section-heading"><p class="eyebrow">Dirección de arte</p><h2>Fotogramas clave para los GIF.</h2><p>Explora siete momentos del personaje y del territorio. Cada tarjeta reproduce su GIF local y se adapta automáticamente a escritorio y móvil.</p></div>
+      <div class="motion-grid">
+        <article class="motion-card"><div class="frame-visual pose-run"><img class="motion-gif" src="assets/Carrera%20del%20Sombrero%20de%20Paja.gif" alt="Personaje corriendo"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i></div><div><span>01</span><h3>Correr</h3><p>Paso amplio, cabello y mochila con rebote sutil.</p></div></article>
+        <article class="motion-card"><div class="frame-visual pose-jump"><img class="motion-gif" src="assets/Salto%20de%20yubarta%20sobre%20la%20lancha.gif" alt="Salto de yubarta sobre la lancha"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i></div><div><span>02</span><h3>Saltar</h3><p>Impulso vertical para bordes, muelles y pequeñas islas.</p></div></article>
+        <article class="motion-card"><div class="frame-visual pose-boat"><img class="motion-gif" src="assets/Viaje%20en%20bote%20al%20para%C3%ADso%20tropical.gif" alt="Viaje en bote al paraíso tropical"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i><i class="boat-mark"></i></div><div><span>03</span><h3>Navegar</h3><p>Postura estable en la lancha y balanceo sincronizado con el mar.</p></div></article>
+        <article class="motion-card"><div class="frame-visual pose-rhythm"><img class="motion-gif" src="assets/Animaci%C3%B3n%20del%20tambor%20del%20Pac%C3%ADfico%20Colombiano.gif" alt="Animación del tambor del Pacífico"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i><i class="instrument-mark"></i></div><div><span>04</span><h3>Tocar</h3><p>Giro de cintura y manos preparadas para marimba, bombo, cununo o guasá.</p></div></article>
+        <article class="motion-card"><div class="frame-visual pose-boat"><img class="motion-gif" src="assets/Viaje%20en%20brujita%20por%20el%20r%C3%ADo%20Sanquianga.gif" alt="Viaje en brujita por el río Sanquianga"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i></div><div><span>05</span><h3>Río Sanquianga</h3><p>Un recorrido fluvial entre manglares, canales y memoria del Pacífico.</p></div></article>
+        <article class="motion-card"><div class="frame-visual pose-run"><img class="motion-gif" src="assets/Viaje%20lluvioso%20en%20mototaxi.gif" alt="Viaje lluvioso en mototaxi"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i></div><div><span>06</span><h3>Mototaxi bajo la lluvia</h3><p>Movilidad cotidiana, lluvia tropical y energía de la ruta urbana.</p></div></article>
+        <article class="motion-card"><div class="frame-visual pose-rhythm"><img class="motion-gif" src="assets/Viaje%20musical%20por%20el%20Pac%C3%ADfico%20Colombiano.gif" alt="Viaje musical por el Pacífico Colombiano"><i class="avatar hat"></i><i class="avatar hair"></i><i class="avatar face"></i><i class="avatar body"></i><i class="avatar leg leg-a"></i><i class="avatar leg leg-b"></i><i class="instrument-mark"></i></div><div><span>07</span><h3>Viaje musical</h3><p>El territorio se convierte en ritmo cuando las cuatro estaciones se encuentran.</p></div></article>
+      </div>
+    </section>
+
     <section class="section production" id="produccion">
       <div class="section-heading"><p class="eyebrow">Libro de producción</p><h2>Diseñado para aprender haciendo.</h2></div>
       <div class="timeline"><div><b>01 · Investigación</b><p>Referentes del territorio, instrumentos y relatos del Pacífico colombiano.</p></div><div><b>02 · Diseño</b><p>Mapa diorama, personaje aTthan, cámara aérea y estaciones de exploración.</p></div><div><b>03 · Prototipado</b><p>Unity, WebGL, animaciones de interacción, audio espacial y pruebas de navegación.</p></div><div><b>04 · Validación</b><p>Pruebas de controles, rendimiento, legibilidad, accesibilidad y coherencia cultural.</p></div></div>
@@ -51,10 +75,11 @@
 
     <section class="section system"><div class="system-copy"><p class="eyebrow">Descripción del sistema</p><h2>Una experiencia WebGL lista para navegador.</h2><p>El prototipo integra una escena 3D navegable, locomoción en tercera persona, cámara orbital, lancha, agua animada, fauna marina, estaciones musicales y una pantalla de cierre con créditos.</p><ul><li>Entrada principal con teclado y ratón.</li><li>Interacciones contextuales al acercarse a cada instrumento.</li><li>Sonido ambiental y mezcla de instrumentos en el Puente del Piñal.</li><li>Diseño responsive para presentar el proyecto y documentar su desarrollo.</li></ul></div><div class="system-panel"><span class="panel-kicker">ARQUITECTURA</span><div class="node node-main">Escena WebGL</div><div class="node">Jugador + cámara</div><div class="node">Estaciones musicales</div><div class="node">Audio + narrativa</div></div></section>
 
-    <section class="section deliverables" id="entregables"><div class="section-heading"><p class="eyebrow">Entrega final</p><h2>Todo en un mismo punto de acceso.</h2></div><div class="deliverable-grid"><a class="deliverable" href="https://atthan3d.github.io/plazoleta-can-buenaventura/" target="_blank" rel="noreferrer"><span>01</span><div><h3>Prototipo WebGL</h3><p>Acceso directo al juego publicado.</p></div><b>↗</b></a><a class="deliverable" href="https://atthan3d.github.io/plazoleta-can-buenaventura/evaluacion.html" target="_blank" rel="noreferrer"><span>02</span><div><h3>Evaluación y evidencias</h3><p>Instrumento de validación para jugadores.</p></div><b>↗</b></a><a class="deliverable" href="documentacion.html"><span>03</span><div><h3>Documento técnico</h3><p>Arquitectura, decisiones, herramientas y mejoras.</p></div><b>↗</b></a><a class="deliverable" href="#documentacion"><span>04</span><div><h3>Video de presentación</h3><p>Guion preparado para narrar el proceso.</p></div><b>↓</b></a></div></section>
+    <section class="section deliverables" id="entregables"><div class="section-heading"><p class="eyebrow">Entrega final</p><h2>Todo en un mismo punto de acceso.</h2></div><div class="deliverable-grid"><a class="deliverable" href="https://atthan3d.github.io/buenaventura-eco-rutas-webgl/" target="_blank" rel="noreferrer"><span>01</span><div><h3>Prototipo WebGL</h3><p>Acceso directo al juego publicado.</p></div><b>↗</b></a><a class="deliverable" href="https://atthan3d.github.io/buenaventura-eco-rutas-webgl/evaluacion.html" target="_blank" rel="noreferrer"><span>02</span><div><h3>Evaluación y evidencias</h3><p>Instrumento de validación para jugadores.</p></div><b>↗</b></a><a class="deliverable" href="documentacion.html"><span>03</span><div><h3>Documento técnico</h3><p>Arquitectura, decisiones, herramientas y mejoras.</p></div><b>↗</b></a><a class="deliverable" href="#documentacion"><span>04</span><div><h3>Video de presentación</h3><p>Guion preparado para narrar el proceso.</p></div><b>↓</b></a></div></section>
 
     <section class="section documentation" id="documentacion"><div><p class="eyebrow">Documento técnico</p><h2>La historia detrás del prototipo.</h2><p>La documentación final debe acompañar el enlace del juego con capturas, diagrama de arquitectura, decisiones de diseño, proceso, validaciones, mejoras y reflexiones. Esta sección queda lista para incorporar el PDF y el video de presentación cuando estén exportados.</p><div class="note"><b>Próximo paso</b><span>Subir el PDF técnico y el enlace de YouTube al apartado de entregables.</span></div></div><div class="credits"><p class="eyebrow">Créditos y referencias</p><p><strong>Proyecto académico individual</strong><br>Proyecto de Ingeniería I · UNAD<br>Buenaventura, Colombia · 2026</p><p class="muted">Referentes visuales y culturales citados en el documento técnico con normas APA. Recursos propios, Unity y WebGL.</p></div></section>
   </main>
   <footer><span>Buenaventura · Palafitos de la Vida 3D</span><span>Fase 5 · Publicación web y entrega final</span></footer>
+  <nav class="mobile-dock" aria-label="Accesos rápidos"><a href="#inicio"><b>⌂</b>Inicio</a><a href="#rutas"><b>⌖</b>Rutas</a><a href="#movimiento"><b>✦</b>GIFs</a><a href="https://atthan3d.github.io/buenaventura-eco-rutas-webgl/" target="_blank" rel="noreferrer"><b>▶</b>Jugar</a></nav>
 </body>
 </html>
